@@ -171,9 +171,9 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_eco_master_builder
 			modifier = {
-				production_speed_buildings_factor = 0.2
+				production_speed_buildings_factor = 0.1
 				production_speed_infrastructure_factor = 0.1
-				industrial_capacity_factory = 0.1
+				industrial_capacity_factory = 0.05
 			}
 			ai_will_do = {
 				factor = 10
@@ -196,7 +196,7 @@ ideas = {
 			modifier = {
 				production_speed_industrial_complex_factor = 0.2
 				industrial_capacity_factory = 0.1
-				production_speed_buildings_factor = 0.1
+				production_speed_infrastructure_factor = 0.1
 			}
 			ai_will_do = {
 				factor = 10
@@ -240,7 +240,7 @@ ideas = {
 			picture = pwc_cabinet_cand_eco_infrastructure_engineer
 			modifier = {
 				production_speed_infrastructure_factor = 0.2
-				production_speed_buildings_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
 				industrial_capacity_factory = 0.1
 			}
 			ai_will_do = {
@@ -290,7 +290,7 @@ ideas = {
 			modifier = {
 				local_resources_factor = 0.2
 				fuel_gain_factor = 0.1
-				production_factory_max_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.05
 			}
 			ai_will_do = {
 				factor = 10
@@ -311,7 +311,7 @@ ideas = {
 			picture = pwc_cabinet_cand_fin_lean_manager
 			modifier = {
 				production_factory_efficiency_gain_factor = 0.2
-				production_factory_max_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.05
 				conversion_cost_civ_to_mil_factor = -0.1
 			}
 			ai_will_do = {
@@ -356,7 +356,7 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_fin_output_optimizer
 			modifier = {
-				production_factory_max_efficiency_factor = 0.2
+				production_factory_max_efficiency_factor = 0.1
 				production_factory_efficiency_gain_factor = 0.1
 				fuel_gain_factor = 0.1
 			}
@@ -497,8 +497,7 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_arm_iron_fist_commander
 			modifier = {
-				army_attack_factor = 0.2
-				army_core_attack_factor = 0.1
+				army_attack_factor = 0.1
 				dig_in_speed_factor = 0.1
 				experience_gain_army = 0.12
 			}
@@ -521,8 +520,7 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_arm_bulwark_commander
 			modifier = {
-				army_defence_factor = 0.2
-				army_core_defence_factor = 0.1
+				army_defence_factor = 0.1
 				max_dig_in = 3
 				experience_gain_army = 0.12
 			}
@@ -545,7 +543,7 @@ ideas = {
 			picture = pwc_cabinet_cand_arm_urban_assault_leader
 			modifier = {
 				army_core_attack_factor = 0.2
-				army_attack_factor = 0.1
+				army_attack_factor = 0.05
 				special_forces_cap_flat = 3
 				experience_gain_army = 0.12
 			}
@@ -569,7 +567,7 @@ ideas = {
 			picture = pwc_cabinet_cand_arm_fortress_warden
 			modifier = {
 				army_core_defence_factor = 0.2
-				army_defence_factor = 0.1
+				army_defence_factor = 0.05
 				dig_in_speed_factor = 0.1
 				experience_gain_army = 0.12
 			}
@@ -591,9 +589,9 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_arm_iron_organizer
 			modifier = {
-				army_org_factor = 0.2
+				army_org_factor = 0.1
 				experience_gain_army = 0.12
-				army_attack_factor = 0.1
+				army_attack_factor = 0.05
 			}
 			ai_will_do = {
 				factor = 10
@@ -616,9 +614,10 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_navy_blue_water_admiral
 			modifier = {
-				navy_max_range_factor = 0.15
-				experience_gain_navy = 0.12
+				naval_speed_factor = 0.1
 				convoy_escort_efficiency = 0.1
+				navy_fuel_consumption_factor = 0.05
+				experience_gain_navy = 0.12
 			}
 			ai_will_do = {
 				factor = 11
@@ -643,8 +642,8 @@ ideas = {
 			picture = pwc_cabinet_cand_navy_landing_master
 			modifier = {
 				naval_invasion_prep_speed = 0.15
-				naval_invasion_plan_cap = 3
-				navy_max_range_factor = 0.1
+				naval_invasion_penalty = -0.1
+				convoy_escort_efficiency = -0.05
 				experience_gain_navy = 0.12
 			}
 			ai_will_do = {
@@ -671,8 +670,8 @@ ideas = {
 			picture = pwc_cabinet_cand_navy_amphibious_chief
 			modifier = {
 				naval_invasion_plan_cap = 5
-				naval_invasion_prep_speed = 0.1
 				industrial_capacity_dockyard = 0.1
+				naval_invasion_prep_speed = -0.05
 				experience_gain_navy = 0.12
 			}
 			ai_will_do = {
@@ -699,8 +698,8 @@ ideas = {
 			picture = pwc_cabinet_cand_navy_shipbuilding_superuser
 			modifier = {
 				industrial_capacity_dockyard = 0.2
-				naval_invasion_plan_cap = 3
-				naval_hit_chance = 0.1
+				repair_speed_factor = 0.1
+				industrial_capacity_factory = -0.05
 				experience_gain_navy = 0.12
 			}
 			ai_will_do = {
@@ -726,9 +725,9 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_navy_silent_commodore
 			modifier = {
-				navy_visibility = -0.15
-				naval_hit_chance = 0.1
-				navy_max_range_factor = 0.1
+				navy_visibility = -0.1
+				naval_hit_chance = 0.05
+				naval_speed_factor = -0.03
 				experience_gain_navy = 0.12
 			}
 			ai_will_do = {
@@ -757,9 +756,9 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_air_dogfight_ace
 			modifier = {
-				air_attack_factor = 0.2
-				air_agility_factor = 0.1
+				air_attack_factor = 0.1
 				air_superiority_detect_factor = 0.1
+				air_defence_factor = -0.05
 				experience_gain_air = 0.12
 			}
 			ai_will_do = {
@@ -780,8 +779,9 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_air_sky_shield
 			modifier = {
-				air_defence_factor = 0.2
-				air_agility_factor = 0.1
+				air_defence_factor = 0.1
+				air_home_defence_factor = 0.1
+				air_attack_factor = -0.05
 				experience_gain_air = 0.12
 			}
 			ai_will_do = {
@@ -803,9 +803,9 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_air_agility_instructor
 			modifier = {
-				air_agility_factor = 0.2
-				air_attack_factor = 0.1
-				air_superiority_detect_factor = 0.1
+				air_agility_factor = 0.1
+				air_attack_factor = 0.05
+				air_accidents_factor = 0.1
 				experience_gain_air = 0.12
 			}
 			ai_will_do = {
@@ -827,9 +827,9 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_air_ground_crew_inspector
 			modifier = {
+				air_mission_efficiency = 0.1
 				air_accidents_factor = -0.15
-				air_defence_factor = 0.1
-				air_ace_generation_chance_factor = 0.1
+				air_fuel_consumption_factor = 0.05
 				experience_gain_air = 0.12
 			}
 			ai_will_do = {
@@ -851,8 +851,9 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_air_ace_talent_scout
 			modifier = {
+				air_mission_xp_gain_factor = 0.15
 				air_ace_generation_chance_factor = 0.15
-				air_attack_factor = 0.1
+				air_training_xp_gain_factor = -0.05
 				experience_gain_air = 0.12
 			}
 			ai_will_do = {
@@ -878,7 +879,7 @@ ideas = {
 			modifier = {
 				attrition = -0.2
 				out_of_supply_factor = -0.1
-				supply_consumption_factor = -0.1
+				supply_consumption_factor = -0.05
 			}
 			ai_will_do = {
 				factor = 11
@@ -923,7 +924,7 @@ ideas = {
 			modifier = {
 				army_fuel_consumption_factor = -0.15
 				attrition = -0.1
-				supply_consumption_factor = -0.1
+				supply_consumption_factor = -0.05
 			}
 			ai_will_do = {
 				factor = 10
@@ -945,7 +946,7 @@ ideas = {
 			picture = pwc_cabinet_cand_log_retooling_master
 			modifier = {
 				line_change_production_efficiency_factor = 0.2
-				supply_consumption_factor = -0.1
+				supply_consumption_factor = -0.05
 				out_of_supply_factor = -0.1
 			}
 			ai_will_do = {
@@ -966,7 +967,7 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_log_salvage_expert
 			modifier = {
-				supply_consumption_factor = -0.2
+				supply_consumption_factor = -0.1
 				equipment_capture_factor = 0.1
 				attrition = -0.1
 			}
@@ -992,7 +993,7 @@ ideas = {
 			removal_cost = 0
 			picture = pwc_cabinet_cand_mob_morale_inspirer
 			modifier = {
-				army_morale_factor = 0.2
+				army_morale_factor = 0.1
 				planning_speed = 0.1
 				training_time_factor = -0.1
 			}
@@ -1017,7 +1018,7 @@ ideas = {
 			modifier = {
 				planning_speed = 0.15
 				max_planning = 0.1
-				army_morale_factor = 0.1
+				army_morale_factor = 0.05
 			}
 			ai_will_do = {
 				factor = 10
@@ -1084,7 +1085,7 @@ ideas = {
 			picture = pwc_cabinet_cand_mob_forced_march_instructor
 			modifier = {
 				org_loss_when_moving = -0.15
-				army_morale_factor = 0.1
+				army_morale_factor = 0.05
 				army_speed_factor = 0.05
 			}
 			ai_will_do = {

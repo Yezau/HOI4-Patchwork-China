@@ -1136,6 +1136,70 @@ sub_units = {
 		ap_attack = -0.15
 	}
 
+	pwc_unit_robot_dog = {
+		abbreviation = "RDOG"
+		sprite = pwc_infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+		can_be_parachuted = yes
+		type = {
+			infantry
+			support
+		}
+		group = support
+		categories = {
+			category_front_line
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+		}
+		regimental = no
+		same_support_type = pwc_unit_robot_dog
+		combat_width = 0
+		manpower = 150
+		max_strength = 0.6
+		max_organisation = 10
+		default_morale = 0.1
+		training_time = 60
+		weight = 0.08
+		supply_consumption = 0.04
+		essential = {
+			pwc_equipment_robot_dog
+		}
+		need = {
+			pwc_equipment_robot_dog = 24
+		}
+		recon = 1
+		soft_attack = -0.4
+		hard_attack = -0.4
+		defense = -0.4
+		breakthrough = -0.4
+		urban = {
+			attack = 0.15
+		}
+		fort = {
+			attack = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		jungle = {
+			attack = 0.1
+		}
+		hills = {
+			attack = 0.1
+		}
+		mountain = {
+			attack = 0.1
+		}
+		marsh = {
+			attack = 0.05
+		}
+	}
+
 	pwc_unit_assault_engineer = {
 		abbreviation = "AENG"
 		sprite = assault_engineer
