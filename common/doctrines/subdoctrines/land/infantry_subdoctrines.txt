@@ -40,7 +40,7 @@ mobile_infantry = {
 
     rewards = {
         cavalry_charge = {
-            category_cavalry = {
+            category_vehicle_infantry = {
                 breakthrough = 0.20
             }
             pwc_unit_recon = {
@@ -111,10 +111,14 @@ defensive_postures = {
                 original_tag = FIN
             }
         }
+        modifier = {
+            factor = 95
+            original_tag = ROM
+        }
     }
 
     
-    category_cavalry = {
+    category_vehicle_infantry = {
         supply_consumption = -0.01
     }
     category_all_infantry = {
@@ -369,110 +373,6 @@ assault_infantry = {
     }
 }
 
-mounted_infantry = {
-    track = infantry
-    name = SUBDOCTRINE_MOUNTED_INFANTRY
-    description = SUBDOCTRINE_MOUNTED_INFANTRY_DESC
-    icon = GFX_doctrine_mounted_infantry_medium
-
-    xp_cost = 100
-    xp_type = army
-
-
-    mastery = {
-        categories = {
-            category_cavalry
-            category_all_infantry
-        }
-    }
-    available = {
-        always = yes
-    }
-    visible = {
-        has_dlc = "No Compromise, No Surrender"
-    }
-
-    ai_will_do = {
-        base = 1
-        modifier = {
-            factor = 0.5
-            is_major = yes
-        }
-    }
-    category_cavalry = {
-        soft_attack = 0.1
-        breakthrough = 0.1
-    }
-
-
-    
-
-    rewards = {
-        dragoon_traditions = {
-            category_cavalry = {
-                breakthrough = 0.20
-                defense = 0.1
-            }
-        }
-
-        mounted_skirmish_groups = {
-            pwc_unit_recon = {
-                max_organisation = 10
-                soft_attack = 0.2
-                battalion_mult = {
-                    category = category_light_infantry
-                    soft_attack = 0.1
-                    defense = 0.1
-                }
-                battalion_mult = {
-                    category = category_light_infantry
-                    max_organisation = 5
-                    add = yes
-                }
-            }
-            category_cavalry = {
-                max_organisation = 5
-            }
-        }
-
-        anti_mechanized_cavalry_groups = {
-            category_cavalry = {
-                hard_attack = 0.2
-                ap_attack = 0.2
-            }
-		}
-
-		beasts_of_war = {
-            category_cavalry = {
-                maximum_speed = 0.4
-                max_strength = 0.05
-            }
-            pwc_unit_recon = {
-                maximum_speed = 0.4
-                battalion_mult = {
-                    category = category_cavalry
-                    max_strength = 5
-                    add = yes
-                }
-            }
-        }
-        limbered_combat_support = {
-            pwc_unit_artillery = {
-                maximum_speed = 0.1
-            }
-            pwc_unit_anti_tank = {
-                maximum_speed = 0.1
-            }
-            pwc_unit_anti_air = {
-                maximum_speed = 0.1
-            }
-            pwc_unit_rocket_artillery = {
-                maximum_speed = 0.1
-            }
-        }
-
-    }
-}
 
 commandos = {
     track = infantry
@@ -777,7 +677,7 @@ peoples_war = {
             mastery = 50
             category_light_infantry = {
                 soft_attack = 0.1
-                max_strength = 0.15
+                max_strength_factor = 0.15
             }
         }
     }
@@ -806,7 +706,7 @@ great_war_infantry = {
     }
      
     
-    category_cavalry = {
+    category_vehicle_infantry = {
         supply_consumption = -0.02
     }
     category_light_infantry = {

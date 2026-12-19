@@ -7,7 +7,7 @@ https://creativecommons.org/licenses/by/4.0/
 本 MOD 对原录音进行响度统一及 OGG Vorbis 转码，保留完整时长与原曲名。
 Changes: loudness normalization and OGG Vorbis transcoding; no cuts or rearrangement.
 These recordings remain under CC BY 4.0, separately from the mod's own assets.
-No endorsement by the composer is implied. See LICENSE-CC-BY-4.0.txt.
+No endorsement by the composer is implied. See LICENSE-CC-BY-4.0.md.
 
 Menu theme: Shenyang - Kevin MacLeod (music/hoi4mainthemeallies.ogg).
 

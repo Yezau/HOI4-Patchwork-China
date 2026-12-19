@@ -246,7 +246,7 @@ infiltration_tactics = {
                     soft_attack = 0.1
                 }
                 battalion_mult = {
-                    category = category_cavalry
+                    category = category_vehicle_infantry
                     soft_attack = 0.1
                 }
 
@@ -295,7 +295,10 @@ grand_assault = {
                 original_tag = ITA
             }
         }
-
+        modifier = {
+            factor = 75
+            original_tag = ROM
+        }
     }
 
     
@@ -644,7 +647,7 @@ guerilla_war = {
     rewards = {
         catch_and_seize = {
         
-            category_cavalry = {
+            category_vehicle_infantry = {
                 equipment_capture_factor = 0.01
                 plains = {
                     movement = 0.1
